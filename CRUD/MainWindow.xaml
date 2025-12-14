@@ -21,7 +21,7 @@
         <Button  x:Name="DeleteBtn" Content="Delete" HorizontalAlignment="Left" Margin="413,255,0,0" VerticalAlignment="Top" Height="65" Width="148" FontSize="16" FontWeight="Bold" Click="DeleteBtn_Click"/>
         <Label Content="WPF CURD APPLICATION" HorizontalAlignment="Left" Margin="295,0,0,0" VerticalAlignment="Top"/>
         <TextBox x:Name="Name_txt" HorizontalAlignment="Left" Margin="131,51,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
-        <Label x:Name="ID_lbl" Content="ID" HorizontalAlignment="Left" Margin="252,200,0,0" VerticalAlignment="Top"/>
+        <Label x:Name="ID_lbl" Content="ID" HorizontalAlignment="Left" Margin="295,0,0,0" VerticalAlignment="Center" RenderTransformOrigin="2.126,1.241"/>
         <TextBox x:Name="ID_txt" HorizontalAlignment="Center" TextWrapping="Wrap" Text="" VerticalAlignment="Center" Width="120"/>
 
     </Grid>
